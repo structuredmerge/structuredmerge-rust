@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived.**
+>
+> All Rust crates — including the StructuredMerge kernel, `structuredmerge-core`, `smorg`, generated language bindings, and [`kettle-rusty`](https://github.com/structuredmerge/structuredmerge/tree/main/crates/kettle-rusty) — now live in [**`structuredmerge/structuredmerge`**](https://github.com/structuredmerge/structuredmerge).
+>
+> This repository is retained in read-only archival form so pre-split commit and package-provenance links continue to resolve.
+
 # StructuredMerge Rust native layer
 
 This repository contains [`kettle-rusty`](crates/kettle-rusty), the Rust project
